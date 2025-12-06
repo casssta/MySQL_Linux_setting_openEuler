@@ -1,0 +1,2 @@
+# MySQL_Linux_setting_openEuler
+为想要使用MySQL的人提供一些帮助
